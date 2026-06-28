@@ -1,9 +1,27 @@
 # Hey, I'm Carson
 
-Incoming CS student at UW-Madison (Fall 2026), building toward founding a software startup.
+CS student at UW-Madison (Class of 2029), building toward founding a software startup.
 
-Currently finishing my first year at St. Norbert College before transferring to Madison for Computer Science.
+**Currently:** Building [CodeReview AI](https://codereviewai.app) — an AI-powered code reviewer with freemium billing (React · Supabase · Stripe · Claude API).
 
-This summer: learning Python via CS50P and building my first projects.
+---
 
-**Interests:** software development · AI tools · vibe coding · entrepreneurship · building things
+## 🚀 Projects
+
+- **[CodeReview AI](https://github.com/carson-emenecker/ai-code-reviewer)** — AI-powered code reviewer with freemium billing. Catches bugs, security issues, and improvement suggestions with severity ratings. Live at [codereviewai.app](https://codereviewai.app)
+- - **[AI Flashcard Generator](https://github.com/carson-emenecker/ai-flashcard-generator)** — Turn any text into interactive flashcards in seconds. No install, no backend, just open and go. Powered by the Claude API.
+  - - **[AI Knowledge Base Chat](https://github.com/carson-emenecker/ai-knowledge-base-chat)** — Drop in any document or FAQ and instantly chat with it. Single-file app, no backend required.
+   
+    - ---
+
+    ## 🛠️ Interests
+
+    software development · AI tools · entrepreneurship · building things · vibe coding
+
+    ---
+
+    ## 📬 Connect
+
+    - 🌐 [carsonemenecker.com](https://carsonemenecker.com)
+    - - 💼 [LinkedIn](https://linkedin.com/in/carson-emenecker)
+      - - 📧 cemenecker@gmail.com
