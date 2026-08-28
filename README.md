@@ -1,27 +1,32 @@
 # Hey, I'm Carson
 
-CS student at UW-Madison (Class of 2029), building toward founding a software startup.
+Computer Science student at UW–Madison building software around real-world operational problems.
 
-**Currently:** Building [CodeReview AI](https://codereviewai.app) — freemium AI code reviewer.
+I use AI heavily as a development tool, with a focus on understanding the problem, designing the system, testing the result, debugging failures, and validating what actually ships.
 
----
+## Selected Work
 
-## 🚀 Projects
+### Manufacturing Operations Platform
 
-**[CodeReview AI](https://github.com/carson-emenecker/ai-code-reviewer)** — AI code reviewer with freemium billing, auth, and Stripe payments. Live at [codereviewai.app](https://codereviewai.app)
+Sanitized, synthetic, read-only demonstration of an end-to-end manufacturing MRP and traceability system built around real operational workflows.
 
-**[AI Flashcard Generator](https://github.com/carson-emenecker/ai-flashcard-generator)** — Turn any text into interactive flashcards instantly. No install, no backend, Claude API.
+[Interactive demo →](https://mrp.carsonemenecker.com)
 
-**[AI Knowledge Base Chat](https://github.com/carson-emenecker/ai-knowledge-base-chat)** — Drop in any document and chat with it. Single-file, no backend, Claude API.
+### CodeReview AI
 
----
+AI-assisted code-review SaaS with multi-language analysis, authentication, usage limits, subscriptions, and security-focused review workflows.
 
-## 🛠️ Interests
+[Live app →](https://codereviewai.app) · [Source →](https://github.com/carson-emenecker/ai-code-reviewer)
 
-software development · AI tools · entrepreneurship · building things · vibe coding
+## Experiments
 
----
+- [AI Flashcard Generator](https://github.com/carson-emenecker/ai-flashcard-generator) — single-file study tool using the Claude API.
+- [AI Knowledge Base Chat](https://github.com/carson-emenecker/ai-knowledge-base-chat) — single-file prototype for asking questions against provided source material.
 
-## 📢 Connect
+## Tools
 
-[carsonemenecker.com](https://carsonemenecker.com) · [LinkedIn](https://linkedin.com/in/carson-emenecker) · cemenecker@gmail.com
+TypeScript · Python · JavaScript · Next.js · React · PostgreSQL · Prisma · Git/GitHub · Vercel
+
+## Connect
+
+[Portfolio](https://carsonemenecker.com) · [LinkedIn](https://linkedin.com/in/carson-emenecker)
