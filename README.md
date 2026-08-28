@@ -2,7 +2,7 @@
 
 Computer Science student at UW–Madison building software around real-world operational problems.
 
-I use AI heavily as a development tool, with a focus on understanding the problem, designing the system, testing the result, debugging failures, and validating what actually ships.
+My development process is AI-assisted, with a focus on understanding the problem, designing the system, testing the result, debugging failures, and validating what actually ships.
 
 ## Selected Work
 
